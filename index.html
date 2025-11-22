@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secret — Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="overlay">
+    <div class="card">
+      <h1>Enter the password</h1>
+      <form id="loginForm">
+        <input id="pwd" type="password" placeholder="Password" required />
+        <button type="submit">Enter</button>
+      </form>
+      <p id="msg" class="error"></p>
+    </div>
+  </div>
+
+  <script src="style.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
